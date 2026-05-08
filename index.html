@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Pronoms — 20 Exercices (5è) — Sid KHALIFA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Quicksand:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose-light: #ffd0e0;
+    --rose: #ff6b9d;
+    --rose-deep: #e23e7d;
+    --grenat: #7a1832;
+    --grenat-dark: #4a0f1f;
+    --cream: #fff7fa;
+    --green: #1f8a45;
+    --green-bg: #d6f5e0;
+    --red: #c8102e;
+    --red-bg: #ffd9df;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: 'Quicksand', system-ui, sans-serif;
+    color: #2a0a14;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at 10% 0%, #ffb3cf 0%, transparent 45%),
+      radial-gradient(circle at 90% 100%, #5e0e26 0%, transparent 50%),
+      linear-gradient(135deg, #ffb3cf 0%, #ff6b9d 35%, #a51f44 70%, #5e0e26 100%);
+    background-attachment: fixed;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header.hero {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 24px;
+    padding: 28px 24px 24px;
+    box-shadow: 0 20px 50px rgba(74, 15, 31, 0.35);
+    margin-bottom: 28px;
+    border: 2px solid rgba(255, 107, 157, 0.3);
+  }
+  .logo {
+    width: 140px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    display: block;
+    margin: 0 auto 16px;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--grenat);
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin: 6px 0 4px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .subtitle {
+    color: var(--rose-deep);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0 0 8px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .author {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--rose) 0%, var(--grenat) 100%);
+    color: #fff;
+    padding: 6px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 8px;
+    box-shadow: 0 4px 12px rgba(122, 24, 50, 0.4);
+  }
+  .intro {
+    margin-top: 14px;
+    color: #4a0f1f;
+    font-size: 0.98rem;
+    line-height: 1.5;
+  }
+  .top-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+  button, .btn {
+    font-family: 'Quicksand', sans-serif;
+    cursor: pointer;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.2s ease;
+    letter-spacing: 0.3px;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--grenat) 0%, var(--rose-deep) 100%);
+    color: white;
+    box-shadow: 0 6px 18px rgba(122, 24, 50, 0.4);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(122, 24, 50, 0.55); }
+  .btn-secondary {
+    background: white;
+    color: var(--grenat);
+    border: 2px solid var(--grenat);
+  }
+  .btn-secondary:hover { background: var(--grenat); color: white; transform: translateY(-2px); }
+
+  .score-bar {
+    position: sticky;
+    top: 12px;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-radius: 999px;
+    padding: 10px 22px;
+    margin: 0 auto 24px;
+    max-width: 360px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--grenat);
+    box-shadow: 0 8px 22px rgba(74, 15, 31, 0.3);
+    border: 2px solid rgba(255, 107, 157, 0.4);
+    font-size: 1rem;
+  }
+  .score-bar span { color: var(--rose-deep); }
+
+  .exo {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 10px 28px rgba(74, 15, 31, 0.22);
+    border-left: 6px solid var(--rose-deep);
+    transition: transform 0.18s ease;
+  }
+  .exo:hover { transform: translateY(-2px); }
+  .exo-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .num {
+    background: linear-gradient(135deg, var(--grenat), var(--rose-deep));
+    color: #fff;
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-weight: 700;
+    flex-shrink: 0;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 10px rgba(122,24,50,0.35);
+  }
+  .tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: var(--rose-light);
+    color: var(--grenat);
+    padding: 4px 12px;
+    border-radius: 999px;
+    letter-spacing: 0.6px;
+  }
+  .question {
+    font-size: 1.05rem;
+    margin: 6px 0 14px;
+    line-height: 1.55;
+    color: #2a0a14;
+  }
+  .question em {
+    color: var(--rose-deep);
+    font-style: normal;
+    font-weight: 700;
+  }
+  input[type="text"] {
+    font-family: 'Quicksand', sans-serif;
+    padding: 10px 14px;
+    border: 2px solid #e8b8c9;
+    border-radius: 10px;
+    font-size: 1rem;
+    width: 220px;
+    max-width: 100%;
+    transition: border 0.18s ease, background 0.2s ease;
+    background: #fff;
+  }
+  input[type="text"]:focus {
+    outline: none;
+    border-color: var(--rose-deep);
+    box-shadow: 0 0 0 3px rgba(226, 62, 125, 0.18);
+  }
+  input.correct, .qcm label.correct {
+    background: var(--green-bg) !important;
+    border-color: var(--green) !important;
+    color: var(--green) !important;
+    font-weight: 700;
+  }
+  input.wrong, .qcm label.wrong {
+    background: var(--red-bg) !important;
+    border-color: var(--red) !important;
+    color: var(--red) !important;
+    font-weight: 700;
+  }
+
+  .qcm { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .qcm label {
+    background: #fff;
+    border: 2px solid #e8b8c9;
+    border-radius: 12px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+  }
+  .qcm label:hover { border-color: var(--rose-deep); background: #fff5f8; }
+  .qcm input[type="radio"] { accent-color: var(--grenat); }
+
+  .feedback {
+    margin-top: 10px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    min-height: 18px;
+  }
+  .feedback.ok { color: var(--green); }
+  .feedback.ko { color: var(--red); }
+
+  .explanation {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: linear-gradient(135deg, #fff5f8 0%, #ffe6ee 100%);
+    border-left: 4px solid var(--grenat);
+    border-radius: 8px;
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: var(--grenat-dark);
+  }
+  .explanation strong { color: var(--grenat); }
+  .explanation.show { display: block; animation: fade 0.3s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+  .bottom-actions {
+    margin-top: 32px;
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .footer {
+    text-align: center;
+    color: #fff;
+    margin-top: 30px;
+    font-size: 0.88rem;
+    opacity: 0.92;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  }
+
+  @media (max-width: 600px) {
+    input[type="text"] { width: 100%; }
+    .logo { width: 110px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <img class="logo" src="https://customer-assets.emergentagent.com/job_0f8492c4-e083-443f-ac96-2711365bef67/artifacts/xfjuf529_logo%20design.jpg" alt="Logo FRANSID — Sid Khalifa">
+    <p class="subtitle">Français · Niveau 5<sup>e</sup></p>
+    <h1>Les Pronoms — 20 Exercices Interactifs</h1>
+    <div class="author">Exercice de Sid KHALIFA</div>
+    <p class="intro">Identifie et utilise correctement les différents types de pronoms : <strong>personnels, possessifs, démonstratifs, relatifs, interrogatifs et indéfinis</strong>. Tape ta réponse ou choisis la bonne option : elle deviendra <span style="color:var(--green);font-weight:700">verte</span> si elle est correcte, <span style="color:var(--red);font-weight:700">rouge</span> si elle est fausse.</p>
+    <div class="top-actions">
+      <button class="btn btn-primary" onclick="downloadHTML()" data-testid="download-btn-top">⬇ Télécharger ce fichier HTML</button>
+      <button class="btn btn-secondary" onclick="resetAll()" data-testid="reset-btn">↻ Recommencer</button>
+    </div>
+  </header>
+
+  <div class="score-bar" data-testid="score-bar">Score : <span id="score">0</span> / 20</div>
+
+  <main id="exercises"><section class="exo" data-testid="exo-1">
+    <div class="exo-head">
+      <div class="num">1</div>
+      <span class="tag">Pronom personnel sujet</span>
+    </div>
+    <p class="question">Complète : « ___ vais à l'école tous les matins. »</p>
+  <input type="text" data-idx="0" data-testid="input-1" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="0" data-testid="feedback-1"></div><div class="explanation" data-expl="0" data-testid="expl-1"><strong>💡 Explication :</strong> <strong>Je</strong> est un <em>pronom personnel sujet</em> à la 1<sup>re</sup> personne du singulier. Il remplace le nom de la personne qui parle et fait l'action.</div></section><section class="exo" data-testid="exo-2">
+    <div class="exo-head">
+      <div class="num">2</div>
+      <span class="tag">Pronom personnel sujet</span>
+    </div>
+    <p class="question">Choisis le bon pronom : « ___ chantons ensemble dans la chorale. »</p>
+  <div class="qcm">
+        <label data-idx="1" data-opt="Je" data-testid="qcm-2-opt-0">
+          <input type="radio" name="q1" value="Je">
+          <span>Je</span>
+        </label>
+        <label data-idx="1" data-opt="Tu" data-testid="qcm-2-opt-1">
+          <input type="radio" name="q1" value="Tu">
+          <span>Tu</span>
+        </label>
+        <label data-idx="1" data-opt="Nous" data-testid="qcm-2-opt-2">
+          <input type="radio" name="q1" value="Nous">
+          <span>Nous</span>
+        </label>
+        <label data-idx="1" data-opt="Ils" data-testid="qcm-2-opt-3">
+          <input type="radio" name="q1" value="Ils">
+          <span>Ils</span>
+        </label></div><div class="feedback" data-fb="1" data-testid="feedback-2"></div><div class="explanation" data-expl="1" data-testid="expl-2"><strong>💡 Explication :</strong> Le verbe <em>chantons</em> se termine par <strong>-ons</strong> : c'est la 1<sup>re</sup> personne du pluriel, donc le pronom sujet est <strong>nous</strong>.</div></section><section class="exo" data-testid="exo-3">
+    <div class="exo-head">
+      <div class="num">3</div>
+      <span class="tag">Pronom personnel COD</span>
+    </div>
+    <p class="question">Remplace le COD : « Je vois <em>le livre</em>. » → « Je ___ vois. »</p>
+  <input type="text" data-idx="2" data-testid="input-3" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="2" data-testid="feedback-3"></div><div class="explanation" data-expl="2" data-testid="expl-3"><strong>💡 Explication :</strong> <strong>Le</strong> est un <em>pronom personnel COD</em> qui remplace un nom masculin singulier (« le livre »). Devant une voyelle, il s'élide en <strong>l'</strong>.</div></section><section class="exo" data-testid="exo-4">
+    <div class="exo-head">
+      <div class="num">4</div>
+      <span class="tag">Pronom personnel COI</span>
+    </div>
+    <p class="question">Remplace le COI : « Je parle <em>à mon ami</em>. » → « Je ___ parle. »</p>
+  <input type="text" data-idx="3" data-testid="input-4" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="3" data-testid="feedback-4"></div><div class="explanation" data-expl="3" data-testid="expl-4"><strong>💡 Explication :</strong> <strong>Lui</strong> est un <em>pronom personnel COI</em> qui remplace « à + nom de personne » au singulier (masculin ou féminin).</div></section><section class="exo" data-testid="exo-5">
+    <div class="exo-head">
+      <div class="num">5</div>
+      <span class="tag">Pronom personnel réfléchi</span>
+    </div>
+    <p class="question">Complète : « Elle ___ lave les mains avant de manger. »</p>
+  <div class="qcm">
+        <label data-idx="4" data-opt="la" data-testid="qcm-5-opt-0">
+          <input type="radio" name="q4" value="la">
+          <span>la</span>
+        </label>
+        <label data-idx="4" data-opt="le" data-testid="qcm-5-opt-1">
+          <input type="radio" name="q4" value="le">
+          <span>le</span>
+        </label>
+        <label data-idx="4" data-opt="se" data-testid="qcm-5-opt-2">
+          <input type="radio" name="q4" value="se">
+          <span>se</span>
+        </label>
+        <label data-idx="4" data-opt="lui" data-testid="qcm-5-opt-3">
+          <input type="radio" name="q4" value="lui">
+          <span>lui</span>
+        </label></div><div class="feedback" data-fb="4" data-testid="feedback-5"></div><div class="explanation" data-expl="4" data-testid="expl-5"><strong>💡 Explication :</strong> <strong>Se</strong> est un <em>pronom personnel réfléchi</em>. Il indique que le sujet fait l'action sur lui-même (verbe pronominal : <em>se laver</em>).</div></section><section class="exo" data-testid="exo-6">
+    <div class="exo-head">
+      <div class="num">6</div>
+      <span class="tag">Pronom possessif</span>
+    </div>
+    <p class="question">Complète : « Ce livre est à moi, c'est ___. » (deux mots)</p>
+  <input type="text" data-idx="5" data-testid="input-6" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="5" data-testid="feedback-6"></div><div class="explanation" data-expl="5" data-testid="expl-6"><strong>💡 Explication :</strong> <strong>Le mien</strong> est un <em>pronom possessif</em>. Il remplace « mon livre » et indique l'appartenance à la 1<sup>re</sup> personne du singulier.</div></section><section class="exo" data-testid="exo-7">
+    <div class="exo-head">
+      <div class="num">7</div>
+      <span class="tag">Pronom possessif</span>
+    </div>
+    <p class="question">« Ces clés sont à toi, ce sont ___. »</p>
+  <div class="qcm">
+        <label data-idx="6" data-opt="le tien" data-testid="qcm-7-opt-0">
+          <input type="radio" name="q6" value="le tien">
+          <span>le tien</span>
+        </label>
+        <label data-idx="6" data-opt="la tienne" data-testid="qcm-7-opt-1">
+          <input type="radio" name="q6" value="la tienne">
+          <span>la tienne</span>
+        </label>
+        <label data-idx="6" data-opt="les tiens" data-testid="qcm-7-opt-2">
+          <input type="radio" name="q6" value="les tiens">
+          <span>les tiens</span>
+        </label>
+        <label data-idx="6" data-opt="les tiennes" data-testid="qcm-7-opt-3">
+          <input type="radio" name="q6" value="les tiennes">
+          <span>les tiennes</span>
+        </label></div><div class="feedback" data-fb="6" data-testid="feedback-7"></div><div class="explanation" data-expl="6" data-testid="expl-7"><strong>💡 Explication :</strong> « Clés » est un nom <em>féminin pluriel</em>. Le pronom possessif correspondant à « toi » au féminin pluriel est <strong>les tiennes</strong>.</div></section><section class="exo" data-testid="exo-8">
+    <div class="exo-head">
+      <div class="num">8</div>
+      <span class="tag">Pronom démonstratif</span>
+    </div>
+    <p class="question">Complète : « Ce gâteau-ci est meilleur que ___-là. »</p>
+  <input type="text" data-idx="7" data-testid="input-8" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="7" data-testid="feedback-8"></div><div class="explanation" data-expl="7" data-testid="expl-8"><strong>💡 Explication :</strong> <strong>Celui</strong> est un <em>pronom démonstratif</em> masculin singulier. Il remplace « le gâteau » pour éviter la répétition.</div></section><section class="exo" data-testid="exo-9">
+    <div class="exo-head">
+      <div class="num">9</div>
+      <span class="tag">Pronom démonstratif</span>
+    </div>
+    <p class="question">« J'aime ces fleurs, mais je préfère ___ du jardin. »</p>
+  <div class="qcm">
+        <label data-idx="8" data-opt="celui" data-testid="qcm-9-opt-0">
+          <input type="radio" name="q8" value="celui">
+          <span>celui</span>
+        </label>
+        <label data-idx="8" data-opt="celle" data-testid="qcm-9-opt-1">
+          <input type="radio" name="q8" value="celle">
+          <span>celle</span>
+        </label>
+        <label data-idx="8" data-opt="ceux" data-testid="qcm-9-opt-2">
+          <input type="radio" name="q8" value="ceux">
+          <span>ceux</span>
+        </label>
+        <label data-idx="8" data-opt="celles" data-testid="qcm-9-opt-3">
+          <input type="radio" name="q8" value="celles">
+          <span>celles</span>
+        </label></div><div class="feedback" data-fb="8" data-testid="feedback-9"></div><div class="explanation" data-expl="8" data-testid="expl-9"><strong>💡 Explication :</strong> « Fleurs » est <em>féminin pluriel</em>. Le pronom démonstratif est donc <strong>celles</strong>.</div></section><section class="exo" data-testid="exo-10">
+    <div class="exo-head">
+      <div class="num">10</div>
+      <span class="tag">Pronom relatif</span>
+    </div>
+    <p class="question">Complète : « Le livre ___ je lis est passionnant. »</p>
+  <input type="text" data-idx="9" data-testid="input-10" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="9" data-testid="feedback-10"></div><div class="explanation" data-expl="9" data-testid="expl-10"><strong>💡 Explication :</strong> <strong>Que</strong> est un <em>pronom relatif</em> COD. Ici, « le livre » est le complément d'objet direct du verbe « lis » (je lis quoi ? le livre).</div></section><section class="exo" data-testid="exo-11">
+    <div class="exo-head">
+      <div class="num">11</div>
+      <span class="tag">Pronom relatif</span>
+    </div>
+    <p class="question">Complète : « La fille ___ parle est ma sœur. »</p>
+  <input type="text" data-idx="10" data-testid="input-11" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="10" data-testid="feedback-11"></div><div class="explanation" data-expl="10" data-testid="expl-11"><strong>💡 Explication :</strong> <strong>Qui</strong> est un <em>pronom relatif sujet</em>. Ici, « la fille » est le sujet du verbe « parle » (qui parle ? la fille).</div></section><section class="exo" data-testid="exo-12">
+    <div class="exo-head">
+      <div class="num">12</div>
+      <span class="tag">Pronom relatif</span>
+    </div>
+    <p class="question">« C'est l'ami ___ je t'ai parlé hier. »</p>
+  <div class="qcm">
+        <label data-idx="11" data-opt="qui" data-testid="qcm-12-opt-0">
+          <input type="radio" name="q11" value="qui">
+          <span>qui</span>
+        </label>
+        <label data-idx="11" data-opt="que" data-testid="qcm-12-opt-1">
+          <input type="radio" name="q11" value="que">
+          <span>que</span>
+        </label>
+        <label data-idx="11" data-opt="dont" data-testid="qcm-12-opt-2">
+          <input type="radio" name="q11" value="dont">
+          <span>dont</span>
+        </label>
+        <label data-idx="11" data-opt="où" data-testid="qcm-12-opt-3">
+          <input type="radio" name="q11" value="où">
+          <span>où</span>
+        </label></div><div class="feedback" data-fb="11" data-testid="feedback-12"></div><div class="explanation" data-expl="11" data-testid="expl-12"><strong>💡 Explication :</strong> On dit « parler <em>de</em> quelqu'un ». Le pronom relatif <strong>dont</strong> remplace « de + nom » (j'ai parlé <em>de</em> cet ami).</div></section><section class="exo" data-testid="exo-13">
+    <div class="exo-head">
+      <div class="num">13</div>
+      <span class="tag">Pronom relatif</span>
+    </div>
+    <p class="question">Complète : « Voici la ville ___ je suis né. »</p>
+  <input type="text" data-idx="12" data-testid="input-13" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="12" data-testid="feedback-13"></div><div class="explanation" data-expl="12" data-testid="expl-13"><strong>💡 Explication :</strong> <strong>Où</strong> est un <em>pronom relatif</em> qui indique le lieu (et parfois le temps). Ici, il remplace « dans la ville ».</div></section><section class="exo" data-testid="exo-14">
+    <div class="exo-head">
+      <div class="num">14</div>
+      <span class="tag">Pronom relatif composé</span>
+    </div>
+    <p class="question">« La table sur ___ je travaille est ancienne. »</p>
+  <div class="qcm">
+        <label data-idx="13" data-opt="lequel" data-testid="qcm-14-opt-0">
+          <input type="radio" name="q13" value="lequel">
+          <span>lequel</span>
+        </label>
+        <label data-idx="13" data-opt="laquelle" data-testid="qcm-14-opt-1">
+          <input type="radio" name="q13" value="laquelle">
+          <span>laquelle</span>
+        </label>
+        <label data-idx="13" data-opt="lesquels" data-testid="qcm-14-opt-2">
+          <input type="radio" name="q13" value="lesquels">
+          <span>lesquels</span>
+        </label>
+        <label data-idx="13" data-opt="lesquelles" data-testid="qcm-14-opt-3">
+          <input type="radio" name="q13" value="lesquelles">
+          <span>lesquelles</span>
+        </label></div><div class="feedback" data-fb="13" data-testid="feedback-14"></div><div class="explanation" data-expl="13" data-testid="expl-14"><strong>💡 Explication :</strong> « Table » est <em>féminin singulier</em>. Après une préposition (« sur »), on utilise le pronom relatif composé <strong>laquelle</strong>.</div></section><section class="exo" data-testid="exo-15">
+    <div class="exo-head">
+      <div class="num">15</div>
+      <span class="tag">Pronom interrogatif</span>
+    </div>
+    <p class="question">Complète : « ___ veux-tu manger ce soir ? » (une chose)</p>
+  <input type="text" data-idx="14" data-testid="input-15" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="14" data-testid="feedback-15"></div><div class="explanation" data-expl="14" data-testid="expl-15"><strong>💡 Explication :</strong> <strong>Que</strong> est un <em>pronom interrogatif</em> utilisé pour interroger sur une chose, complément d'objet direct.</div></section><section class="exo" data-testid="exo-16">
+    <div class="exo-head">
+      <div class="num">16</div>
+      <span class="tag">Pronom interrogatif</span>
+    </div>
+    <p class="question">« ___ a frappé à la porte ? »</p>
+  <div class="qcm">
+        <label data-idx="15" data-opt="Que" data-testid="qcm-16-opt-0">
+          <input type="radio" name="q15" value="Que">
+          <span>Que</span>
+        </label>
+        <label data-idx="15" data-opt="Qui" data-testid="qcm-16-opt-1">
+          <input type="radio" name="q15" value="Qui">
+          <span>Qui</span>
+        </label>
+        <label data-idx="15" data-opt="Quoi" data-testid="qcm-16-opt-2">
+          <input type="radio" name="q15" value="Quoi">
+          <span>Quoi</span>
+        </label>
+        <label data-idx="15" data-opt="Dont" data-testid="qcm-16-opt-3">
+          <input type="radio" name="q15" value="Dont">
+          <span>Dont</span>
+        </label></div><div class="feedback" data-fb="15" data-testid="feedback-16"></div><div class="explanation" data-expl="15" data-testid="expl-16"><strong>💡 Explication :</strong> <strong>Qui</strong> est un <em>pronom interrogatif</em> qui interroge sur une personne, sujet du verbe (qui fait l'action ?).</div></section><section class="exo" data-testid="exo-17">
+    <div class="exo-head">
+      <div class="num">17</div>
+      <span class="tag">Pronom indéfini</span>
+    </div>
+    <p class="question">Complète : « ___ est venu te voir ce matin. » (une personne, on ne sait pas qui)</p>
+  <input type="text" data-idx="16" data-testid="input-17" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="16" data-testid="feedback-17"></div><div class="explanation" data-expl="16" data-testid="expl-17"><strong>💡 Explication :</strong> <strong>Quelqu'un</strong> est un <em>pronom indéfini</em>. Il désigne une personne sans la nommer précisément.</div></section><section class="exo" data-testid="exo-18">
+    <div class="exo-head">
+      <div class="num">18</div>
+      <span class="tag">Pronom indéfini</span>
+    </div>
+    <p class="question">« Je n'ai vu ___ dans la cour. » (forme négative)</p>
+  <div class="qcm">
+        <label data-idx="17" data-opt="rien" data-testid="qcm-18-opt-0">
+          <input type="radio" name="q17" value="rien">
+          <span>rien</span>
+        </label>
+        <label data-idx="17" data-opt="personne" data-testid="qcm-18-opt-1">
+          <input type="radio" name="q17" value="personne">
+          <span>personne</span>
+        </label>
+        <label data-idx="17" data-opt="aucun" data-testid="qcm-18-opt-2">
+          <input type="radio" name="q17" value="aucun">
+          <span>aucun</span>
+        </label>
+        <label data-idx="17" data-opt="quelqu'un" data-testid="qcm-18-opt-3">
+          <input type="radio" name="q17" value="quelqu'un">
+          <span>quelqu'un</span>
+        </label></div><div class="feedback" data-fb="17" data-testid="feedback-18"></div><div class="explanation" data-expl="17" data-testid="expl-18"><strong>💡 Explication :</strong> Avec « ne… personne », on utilise le pronom indéfini <strong>personne</strong> pour désigner aucun être humain.</div></section><section class="exo" data-testid="exo-19">
+    <div class="exo-head">
+      <div class="num">19</div>
+      <span class="tag">Pronom indéfini</span>
+    </div>
+    <p class="question">« ___ ont compris la leçon (= la totalité des élèves). »</p>
+  <div class="qcm">
+        <label data-idx="18" data-opt="Chacun" data-testid="qcm-19-opt-0">
+          <input type="radio" name="q18" value="Chacun">
+          <span>Chacun</span>
+        </label>
+        <label data-idx="18" data-opt="Tous" data-testid="qcm-19-opt-1">
+          <input type="radio" name="q18" value="Tous">
+          <span>Tous</span>
+        </label>
+        <label data-idx="18" data-opt="Quelques-uns" data-testid="qcm-19-opt-2">
+          <input type="radio" name="q18" value="Quelques-uns">
+          <span>Quelques-uns</span>
+        </label>
+        <label data-idx="18" data-opt="Aucun" data-testid="qcm-19-opt-3">
+          <input type="radio" name="q18" value="Aucun">
+          <span>Aucun</span>
+        </label></div><div class="feedback" data-fb="18" data-testid="feedback-19"></div><div class="explanation" data-expl="18" data-testid="expl-19"><strong>💡 Explication :</strong> <strong>Tous</strong> est un <em>pronom indéfini</em> qui désigne l'ensemble, la totalité d'un groupe (ici : tous les élèves).</div></section><section class="exo" data-testid="exo-20">
+    <div class="exo-head">
+      <div class="num">20</div>
+      <span class="tag">Pronom personnel (impératif)</span>
+    </div>
+    <p class="question">Complète : « Donne-le-___ ! » (à moi)</p>
+  <input type="text" data-idx="19" data-testid="input-20" placeholder="Tape ta réponse…" autocomplete="off"><div class="feedback" data-fb="19" data-testid="feedback-20"></div><div class="explanation" data-expl="19" data-testid="expl-20"><strong>💡 Explication :</strong> À l'impératif affirmatif, le pronom personnel COI de la 1<sup>re</sup> personne devient <strong>moi</strong> (et non « me ») et se place après le verbe avec un trait d'union.</div></section></main>
+
+  <div class="bottom-actions">
+    <button class="btn btn-primary" onclick="toggleCorrection()" id="corrigeBtn" data-testid="corrige-btn">📘 Voir le corrigé avec explications</button>
+    <button class="btn btn-secondary" onclick="downloadHTML()" data-testid="download-btn-bottom">⬇ Télécharger le HTML</button>
+  </div>
+
+  <p class="footer">© Sid KHALIFA — FRANSID · Tous droits réservés</p>
+</div>
+
+<script>
+/* ============================================================
+   20 EXERCICES — Tous types de pronoms (niveau 5è)
+   types: 'fill' (input texte) ou 'qcm' (choix multiples)
+   accept: tableau de réponses acceptées (insensible casse/accents pour fill)
+============================================================ */
+const EXOS = [
+  { type:'fill', tag:'Pronom personnel sujet',
+    q:'Complète : « ___ vais à l\'école tous les matins. »',
+    accept:['je','j\''],
+    expl:'<strong>Je</strong> est un <em>pronom personnel sujet</em> à la 1<sup>re</sup> personne du singulier. Il remplace le nom de la personne qui parle et fait l\'action.' },
+
+  { type:'qcm', tag:'Pronom personnel sujet',
+    q:'Choisis le bon pronom : « ___ chantons ensemble dans la chorale. »',
+    options:['Je','Tu','Nous','Ils'], answer:'Nous',
+    expl:'Le verbe <em>chantons</em> se termine par <strong>-ons</strong> : c\'est la 1<sup>re</sup> personne du pluriel, donc le pronom sujet est <strong>nous</strong>.' },
+
+  { type:'fill', tag:'Pronom personnel COD',
+    q:'Remplace le COD : « Je vois <em>le livre</em>. » → « Je ___ vois. »',
+    accept:['le','l\''],
+    expl:'<strong>Le</strong> est un <em>pronom personnel COD</em> qui remplace un nom masculin singulier (« le livre »). Devant une voyelle, il s\'élide en <strong>l\'</strong>.' },
+
+  { type:'fill', tag:'Pronom personnel COI',
+    q:'Remplace le COI : « Je parle <em>à mon ami</em>. » → « Je ___ parle. »',
+    accept:['lui'],
+    expl:'<strong>Lui</strong> est un <em>pronom personnel COI</em> qui remplace « à + nom de personne » au singulier (masculin ou féminin).' },
+
+  { type:'qcm', tag:'Pronom personnel réfléchi',
+    q:'Complète : « Elle ___ lave les mains avant de manger. »',
+    options:['la','le','se','lui'], answer:'se',
+    expl:'<strong>Se</strong> est un <em>pronom personnel réfléchi</em>. Il indique que le sujet fait l\'action sur lui-même (verbe pronominal : <em>se laver</em>).' },
+
+  { type:'fill', tag:'Pronom possessif',
+    q:'Complète : « Ce livre est à moi, c\'est ___. » (deux mots)',
+    accept:['le mien'],
+    expl:'<strong>Le mien</strong> est un <em>pronom possessif</em>. Il remplace « mon livre » et indique l\'appartenance à la 1<sup>re</sup> personne du singulier.' },
+
+  { type:'qcm', tag:'Pronom possessif',
+    q:'« Ces clés sont à toi, ce sont ___. »',
+    options:['le tien','la tienne','les tiens','les tiennes'], answer:'les tiennes',
+    expl:'« Clés » est un nom <em>féminin pluriel</em>. Le pronom possessif correspondant à « toi » au féminin pluriel est <strong>les tiennes</strong>.' },
+
+  { type:'fill', tag:'Pronom démonstratif',
+    q:'Complète : « Ce gâteau-ci est meilleur que ___-là. »',
+    accept:['celui'],
+    expl:'<strong>Celui</strong> est un <em>pronom démonstratif</em> masculin singulier. Il remplace « le gâteau » pour éviter la répétition.' },
+
+  { type:'qcm', tag:'Pronom démonstratif',
+    q:'« J\'aime ces fleurs, mais je préfère ___ du jardin. »',
+    options:['celui','celle','ceux','celles'], answer:'celles',
+    expl:'« Fleurs » est <em>féminin pluriel</em>. Le pronom démonstratif est donc <strong>celles</strong>.' },
+
+  { type:'fill', tag:'Pronom relatif',
+    q:'Complète : « Le livre ___ je lis est passionnant. »',
+    accept:['que','qu\''],
+    expl:'<strong>Que</strong> est un <em>pronom relatif</em> COD. Ici, « le livre » est le complément d\'objet direct du verbe « lis » (je lis quoi ? le livre).' },
+
+  { type:'fill', tag:'Pronom relatif',
+    q:'Complète : « La fille ___ parle est ma sœur. »',
+    accept:['qui'],
+    expl:'<strong>Qui</strong> est un <em>pronom relatif sujet</em>. Ici, « la fille » est le sujet du verbe « parle » (qui parle ? la fille).' },
+
+  { type:'qcm', tag:'Pronom relatif',
+    q:'« C\'est l\'ami ___ je t\'ai parlé hier. »',
+    options:['qui','que','dont','où'], answer:'dont',
+    expl:'On dit « parler <em>de</em> quelqu\'un ». Le pronom relatif <strong>dont</strong> remplace « de + nom » (j\'ai parlé <em>de</em> cet ami).' },
+
+  { type:'fill', tag:'Pronom relatif',
+    q:'Complète : « Voici la ville ___ je suis né. »',
+    accept:['où','ou'],
+    expl:'<strong>Où</strong> est un <em>pronom relatif</em> qui indique le lieu (et parfois le temps). Ici, il remplace « dans la ville ».' },
+
+  { type:'qcm', tag:'Pronom relatif composé',
+    q:'« La table sur ___ je travaille est ancienne. »',
+    options:['lequel','laquelle','lesquels','lesquelles'], answer:'laquelle',
+    expl:'« Table » est <em>féminin singulier</em>. Après une préposition (« sur »), on utilise le pronom relatif composé <strong>laquelle</strong>.' },
+
+  { type:'fill', tag:'Pronom interrogatif',
+    q:'Complète : « ___ veux-tu manger ce soir ? » (une chose)',
+    accept:['que','qu\''],
+    expl:'<strong>Que</strong> est un <em>pronom interrogatif</em> utilisé pour interroger sur une chose, complément d\'objet direct.' },
+
+  { type:'qcm', tag:'Pronom interrogatif',
+    q:'« ___ a frappé à la porte ? »',
+    options:['Que','Qui','Quoi','Dont'], answer:'Qui',
+    expl:'<strong>Qui</strong> est un <em>pronom interrogatif</em> qui interroge sur une personne, sujet du verbe (qui fait l\'action ?).' },
+
+  { type:'fill', tag:'Pronom indéfini',
+    q:'Complète : « ___ est venu te voir ce matin. » (une personne, on ne sait pas qui)',
+    accept:['quelqu\'un','quelqu un','quelqu’un'],
+    expl:'<strong>Quelqu\'un</strong> est un <em>pronom indéfini</em>. Il désigne une personne sans la nommer précisément.' },
+
+  { type:'qcm', tag:'Pronom indéfini',
+    q:'« Je n\'ai vu ___ dans la cour. » (forme négative)',
+    options:['rien','personne','aucun','quelqu\'un'], answer:'personne',
+    expl:'Avec « ne… personne », on utilise le pronom indéfini <strong>personne</strong> pour désigner aucun être humain.' },
+
+  { type:'qcm', tag:'Pronom indéfini',
+    q:'« ___ ont compris la leçon (= la totalité des élèves). »',
+    options:['Chacun','Tous','Quelques-uns','Aucun'], answer:'Tous',
+    expl:'<strong>Tous</strong> est un <em>pronom indéfini</em> qui désigne l\'ensemble, la totalité d\'un groupe (ici : tous les élèves).' },
+
+  { type:'fill', tag:'Pronom personnel (impératif)',
+    q:'Complète : « Donne-le-___ ! » (à moi)',
+    accept:['moi'],
+    expl:'À l\'impératif affirmatif, le pronom personnel COI de la 1<sup>re</sup> personne devient <strong>moi</strong> (et non « me ») et se place après le verbe avec un trait d\'union.' },
+];
+
+/* ===== Normalisation pour comparaison (insensible casse + accents) ===== */
+function normalize(s) {
+  return (s || '')
+    .toString()
+    .toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[’`]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/* ===== Rendu des exercices ===== */
+const container = document.getElementById('exercises');
+EXOS.forEach((exo, i) => {
+  const div = document.createElement('section');
+  div.className = 'exo';
+  div.dataset.testid = `exo-${i+1}`;
+
+  const head = `
+    <div class="exo-head">
+      <div class="num">${i+1}</div>
+      <span class="tag">${exo.tag}</span>
+    </div>
+    <p class="question">${exo.q}</p>
+  `;
+
+  let body = '';
+  if (exo.type === 'fill') {
+    body = `<input type="text" data-idx="${i}" data-testid="input-${i+1}" placeholder="Tape ta réponse…" autocomplete="off" />`;
+  } else {
+    body = `<div class="qcm">` +
+      exo.options.map((opt, k) => `
+        <label data-idx="${i}" data-opt="${opt}" data-testid="qcm-${i+1}-opt-${k}">
+          <input type="radio" name="q${i}" value="${opt}" />
+          <span>${opt}</span>
+        </label>`).join('') +
+      `</div>`;
+  }
+
+  const feedback = `<div class="feedback" data-fb="${i}" data-testid="feedback-${i+1}"></div>`;
+  const expl = `<div class="explanation" data-expl="${i}" data-testid="expl-${i+1}"><strong>💡 Explication :</strong> ${exo.expl}</div>`;
+
+  div.innerHTML = head + body + feedback + expl;
+  container.appendChild(div);
+});
+
+/* ===== Validation automatique ===== */
+const states = new Array(EXOS.length).fill(false); // true si bonne réponse
+
+function checkFill(input) {
+  const i = parseInt(input.dataset.idx, 10);
+  const exo = EXOS[i];
+  const val = normalize(input.value);
+  const fb = document.querySelector(`[data-fb="${i}"]`);
+  input.classList.remove('correct','wrong');
+  if (val === '') { fb.textContent=''; fb.className='feedback'; states[i]=false; updateScore(); return; }
+  const ok = exo.accept.some(a => normalize(a) === val);
+  if (ok) {
+    input.classList.add('correct');
+    fb.textContent = '✓ Bonne réponse !';
+    fb.className = 'feedback ok';
+    states[i] = true;
+  } else {
+    input.classList.add('wrong');
+    fb.textContent = '✗ Essaie encore…';
+    fb.className = 'feedback ko';
+    states[i] = false;
+  }
+  updateScore();
+}
+
+function checkQCM(label) {
+  const i = parseInt(label.dataset.idx, 10);
+  const exo = EXOS[i];
+  const chosen = label.dataset.opt;
+  // reset siblings
+  document.querySelectorAll(`.qcm label[data-idx="${i}"]`).forEach(l => l.classList.remove('correct','wrong'));
+  const fb = document.querySelector(`[data-fb="${i}"]`);
+  if (normalize(chosen) === normalize(exo.answer)) {
+    label.classList.add('correct');
+    fb.textContent = '✓ Bonne réponse !';
+    fb.className = 'feedback ok';
+    states[i] = true;
+  } else {
+    label.classList.add('wrong');
+    // mark the right one too in green for help
+    const rightLabel = [...document.querySelectorAll(`.qcm label[data-idx="${i}"]`)]
+      .find(l => normalize(l.dataset.opt) === normalize(exo.answer));
+    if (rightLabel) rightLabel.classList.add('correct');
+    fb.textContent = '✗ Mauvaise réponse — la bonne est mise en vert.';
+    fb.className = 'feedback ko';
+    states[i] = false;
+  }
+  updateScore();
+}
+
+/* Listeners */
+document.querySelectorAll('input[type="text"][data-idx]').forEach(inp => {
+  inp.addEventListener('input', () => checkFill(inp));
+  inp.addEventListener('blur', () => checkFill(inp));
+});
+document.querySelectorAll('.qcm label').forEach(lbl => {
+  lbl.addEventListener('click', (e) => {
+    const radio = lbl.querySelector('input[type="radio"]');
+    if (radio) radio.checked = true;
+    checkQCM(lbl);
+  });
+});
+
+function updateScore() {
+  const s = states.filter(Boolean).length;
+  document.getElementById('score').textContent = s;
+}
+
+/* ===== Corrigé global ===== */
+let corrigeOpen = false;
+function toggleCorrection() {
+  corrigeOpen = !corrigeOpen;
+  document.querySelectorAll('.explanation').forEach(el => el.classList.toggle('show', corrigeOpen));
+  const btn = document.getElementById('corrigeBtn');
+  btn.textContent = corrigeOpen ? '🙈 Masquer le corrigé' : '📘 Voir le corrigé avec explications';
+  if (corrigeOpen) {
+    // smooth scroll to first explanation
+    const first = document.querySelector('.explanation.show');
+    if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+}
+
+/* ===== Reset ===== */
+function resetAll() {
+  document.querySelectorAll('input[type="text"][data-idx]').forEach(i => { i.value=''; i.classList.remove('correct','wrong'); });
+  document.querySelectorAll('.qcm label').forEach(l => l.classList.remove('correct','wrong'));
+  document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+  document.querySelectorAll('.feedback').forEach(f => { f.textContent=''; f.className='feedback'; });
+  for (let i=0;i<states.length;i++) states[i]=false;
+  updateScore();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+/* ===== Téléchargement du HTML lui-même ===== */
+function downloadHTML() {
+  try {
+    const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    // application/octet-stream force le download (au lieu d'afficher)
+    const blob = new Blob([html], {type: 'application/octet-stream'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'exercices-pronoms-5e-Sid-KHALIFA.html';
+    a.target = '_top';        // sortir de l'iframe parente
+    a.rel = 'noopener';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {
+      try { document.body.removeChild(a); } catch(e) {}
+      URL.revokeObjectURL(url);
+    }, 1500);
+  } catch (err) {
+    // Fallback : ouvrir le contenu dans une nouvelle fenêtre — l'utilisateur fait Ctrl+S
+    try {
+      const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const w = window.open('', '_blank');
+      if (w) {
+        w.document.open();
+        w.document.write(html);
+        w.document.close();
+        alert('Pour enregistrer : Fichier → Enregistrer sous… (Ctrl/Cmd + S) dans la nouvelle fenêtre.');
+      } else {
+        alert('Le téléchargement a été bloqué par le navigateur. Essayez un clic droit sur cette page → « Enregistrer sous… ».');
+      }
+    } catch (e2) {
+      alert('Téléchargement impossible. Faites un clic droit sur la page → « Enregistrer sous… ».');
+    }
+  }
+}
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f8ab880ef698ada',t:'MTc3ODI2Njk2Nw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; visibility: hidden;"></iframe><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;7f7b0fd8732c4326aae4b9d58d5c514a&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+</body></html>
